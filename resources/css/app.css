@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+@theme {
+    --color-gold: #d4af37;
+    --color-gold-light: #e8c94a;
+    --color-gold-dark: #b8960e;
+    --color-dark: #0a0908;
+    --color-dark-light: #1a1916;
+    --color-dark-lighter: #2a2926;
+    --color-dark-card: #141310;
+    --color-dark-border: #3a3936;
+    --font-display: 'Cinzel', serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+    --font-serif: 'GFS Didot', serif;
+}
