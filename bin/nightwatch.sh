@@ -43,6 +43,11 @@ process_issue() {
   # Ensure we're on a clean base
   git checkout "$BASE_BRANCH"
   git pull origin "$BASE_BRANCH"
+
+  # Delete existing branch if it exists (from a previous failed run)
+  git branch -D "$branch" 2>/dev/null || true
+  git push origin --delete "$branch" 2>/dev/null || true
+
   git checkout -b "$branch"
 
   # Hand off to Claude Code
